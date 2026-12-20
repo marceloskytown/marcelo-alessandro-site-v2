@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', function () {
       if (msg) texto += ' Mensagem: ' + msg;
       if (email) texto += ' (e-mail para contato: ' + email + ')';
 
-      var url = 'https://wa.me/5561982703757?text=' + encodeURIComponent(texto);
+      var url = 'https://wa.me/5561982427123?text=' + encodeURIComponent(texto);
       window.open(url, '_blank');
     });
   }
